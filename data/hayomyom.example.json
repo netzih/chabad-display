@@ -1,0 +1,4 @@
+{
+  "_comment": "Copy to hayomyom.json. One entry per Hebrew date, keyed like \"Kislev 15\" or \"Adar II 3\". Only add text you have permission to display (Chabad.org / Kehot).",
+  "Kislev 15": { "text": "Paste the day's Hayom Yom here.", "source": "Hayom Yom, Kehot Publication Society" }
+}

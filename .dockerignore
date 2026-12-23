@@ -1,0 +1,7 @@
+**/node_modules
+platforms
+dist
+tools
+.git
+server/config.json
+data

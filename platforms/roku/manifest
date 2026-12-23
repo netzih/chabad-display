@@ -1,0 +1,17 @@
+title=Community Display
+major_version=1
+minor_version=1
+build_version=1
+ui_resolutions=fhd
+mm_icon_focus_fhd=pkg:/images/focus_fhd.png
+mm_icon_focus_hd=pkg:/images/focus_hd.png
+splash_screen_fhd=pkg:/images/splash_fhd.png
+splash_screen_hd=pkg:/images/splash_hd.png
+splash_color=#071226
+splash_min_time=800
+# ---- Community Display settings ----
+# Optional: pre-fill one organization's display address (e.g. https://tv.yourorg.org/).
+# Leave it empty and the channel asks for the address the first time it opens (press * to change it later).
+display_url=
+# Set to 1 if Hebrew shows up backwards on your Roku (depends on the Roku OS text engine).
+hebrew_reverse=0

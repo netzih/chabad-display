@@ -1,0 +1,12 @@
+services:
+  display:
+    build: .
+    container_name: chabad-display
+    restart: unless-stopped
+    env_file: .env          # ADMIN_PASSWORD=…
+    ports:
+      - "127.0.0.1:8099:8080"   # Caddy proxies a public hostname to this
+    volumes:
+      - ./server/config.json:/app/server/config.json:ro
+      - ./web/img:/app/web/img:ro
+      - ./data:/app/data

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Community Display UX Scenario</title>
+<style>
+  @page { size: A4; margin: 16mm; }
+  body { font: 11pt/1.5 -apple-system, "Helvetica Neue", Arial, sans-serif; color: #1d2433; }
+  h1 { font-size: 20pt; margin: 0 0 2mm; } h2 { font-size: 13pt; margin: 7mm 0 2mm; border-bottom: 1px solid #ccd; padding-bottom: 1mm; }
+  .meta { color: #5b6478; margin-bottom: 4mm; }
+  img { width: 100%; border: 1px solid #ccd; margin: 2mm 0 1mm; }
+  .cap { font-size: 9pt; color: #5b6478; margin-bottom: 3mm; }
+  table { border-collapse: collapse; width: 100%; } td, th { border: 1px solid #ccd; padding: 1.5mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: #f1f3f7; } ol { padding-left: 6mm; } .page { page-break-before: always; }
+</style></head><body>
+<h1>Community Display: UX Scenario</h1>
+<div class="meta">App ID org.communitydisplay.tv · Version 1.1.0 · webOS web app · 1920×1080</div>
+
+<h2>1. What the app does</h2>
+<p>Community Display turns the TV into a digital sign for a synagogue, school or community center. The app connects to the organization's display server and shows a full-screen information display: clock, Hebrew date, Shabbat and holiday times, daily prayer times (zmanim), daily study schedule, upcoming events with QR codes, and announcements. Content rotates automatically; no user interaction is needed after setup.</p>
+<p>No login, account, payment or adult content. No personal data is collected.</p>
+
+<h2>2. Test setup for QA</h2>
+<ol>
+  <li>Launch <b>Community Display</b> from the launcher. The splash screen appears, then the <b>Connect this TV</b> screen.</li>
+  <li>The address field is focused. Using the on-screen keyboard, type the test display address: <b>tv.jewish-richmond.com</b></li>
+  <li>Press <b>OK</b> on the keyboard's Enter key, or move down to <b>Connect</b> and press OK.</li>
+  <li>The app checks the address and opens the display (screen 3 below). The address is saved; on later launches the display opens directly.</li>
+</ol>
+<img src="ux-setup.png"><div class="cap">Screen 1: Connect this TV (first launch only)</div>
+
+<h2>3. Address errors</h2>
+<table>
+  <tr><th>Input</th><th>Result</th></tr>
+  <tr><td>Empty field, press Connect</td><td>"Please type the address first."</td></tr>
+  <tr><td>Address that does not exist or network off</td><td>"Could not reach &lt;address&gt;. Check the spelling and the TV's internet connection."</td></tr>
+  <tr><td>A real website that is not a display server (e.g. www.lg.com)</td><td>"&lt;address&gt; is a website, but not a display. Check the address with your administrator."</td></tr>
+</table>
+
+<div class="page"></div>
+<h2>4. Main display</h2>
+<img src="screenshot-1.png"><div class="cap">Screen 3: Main display. The right-hand panel rotates every 15–20 seconds between Upcoming Events, Event Spotlight, Chassidic Calendar, Holidays and Announcements.</div>
+<img src="screenshot-2.png"><div class="cap">Screen 4: Event spotlight with flyer and QR code</div>
+
+<h2>5. Remote control</h2>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td>Back (on the display)</td><td>Exits to the TV Home screen</td></tr>
+  <tr><td>Hold OK for 2 seconds, or Red button</td><td>Opens Connect this TV to change the address</td></tr>
+  <tr><td>Back (on Connect this TV, when an address is saved)</td><td>Returns to the display</td></tr>
+  <tr><td>Up / Down / OK</td><td>Move between the address field and Connect button; OK activates</td></tr>
+  <tr><td>Magic Remote pointer</td><td>Click the address field or Connect button directly</td></tr>
+  <tr><td>Home</td><td>Leaves the app (standard webOS)</td></tr>
+</table>
+
+<h2>6. Network loss</h2>
+<p>If the network drops while the display is showing, it keeps running on the last data it received and continues to update times from the TV clock. A small red dot appears in the corner when data is more than 15 minutes old. When the network returns, the display refreshes automatically within 2 minutes.</p>
+
+<h2>Contact</h2>
+<p>dev@shluchimtalk.com</p>
+</body></html>

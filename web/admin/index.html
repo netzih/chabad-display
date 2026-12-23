@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Display Admin</title>
+<link rel="icon" href="/img/icon-192.png">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="login-form" class="login-card">
+    <div class="brand"><span class="star">✦</span> Display Admin</div>
+    <label>Password <input type="password" id="password" autocomplete="current-password" autofocus required></label>
+    <button type="submit">Sign in</button>
+    <div class="error" id="login-error"></div>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top">
+    <div class="brand"><span class="star">✦</span> <span id="org">Display</span> <span class="muted">Admin</span></div>
+    <div class="top-right">
+      <span class="status" id="status"></span>
+      <a class="btn ghost" href="/" target="_blank" rel="noopener">Open display ↗</a>
+      <button class="btn ghost" id="logout">Sign out</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="events" class="on">Events</button>
+    <button data-tab="slides">Slides</button>
+    <button data-tab="announcements">Announcements</button>
+    <button data-tab="services">Weekly services</button>
+    <button data-tab="portrait">Portrait</button>
+  </nav>
+
+  <main>
+    <section data-panel="events">
+      <p class="hint">Upcoming events from CiviCRM, plus your weekly services. Turn an event off to hide it on the TVs. Events with a flyer get their own full-screen spotlight; you can turn the flyer off or upload a different one. Changes save automatically and reach the TVs within a minute.</p>
+      <div id="events" class="cards"></div>
+    </section>
+
+    <section data-panel="slides" hidden>
+      <p class="hint">Which slides rotate in the main panel, and in what order.</p>
+      <div id="slides" class="list"></div>
+      <div class="row-fields">
+        <label>Seconds per slide <input type="number" min="5" max="120" id="sec"></label>
+        <label>Seconds per event spotlight <input type="number" min="5" max="120" id="spotsec"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="study"> Always show the “Today’s Study” (Chitas) card</label>
+    </section>
+
+    <section data-panel="announcements" hidden>
+      <p class="hint">Announcements rotate with the other slides. Add an image to show it large, like an event flyer. Dates are optional: leave them empty to show it until you remove it.</p>
+      <div id="announcements" class="cards"></div>
+      <button class="btn" id="add-ann">+ Add announcement</button>
+    </section>
+
+    <section data-panel="services" hidden>
+      <p class="hint">Weekly services appear on the Shabbat card and in Upcoming Events.</p>
+      <div id="services" class="cards"></div>
+      <button class="btn" id="add-svc">+ Add weekly service</button>
+    </section>
+
+    <section data-panel="portrait" hidden>
+      <div class="portrait-edit">
+        <img id="portrait-img" alt="">
+        <div class="fields">
+          <label>Caption <input id="cap1" maxlength="80"></label>
+          <label>Subcaption <input id="cap2" maxlength="120"></label>
+          <label class="btn file">Upload a new photo<input type="file" accept="image/jpeg,image/png,image/webp" id="portrait-file"></label>
+          <p class="hint">A tall photo works best: at least 1100 px wide, with the face in the upper third.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="/admin/admin.js"></script>
+</body>
+</html>

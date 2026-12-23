@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Downloads the feed (or the look-ahead) off the render thread and saves the last good copy to cachefs:/<cacheFile>. -->
+<component name="FeedTask" extends="Task">
+  <interface>
+    <field id="url" type="string" />
+    <field id="cacheFile" type="string" />
+    <field id="result" type="string" alwaysNotify="true" />
+    <field id="error" type="string" alwaysNotify="true" />
+  </interface>
+  <script type="text/brightscript" uri="FeedTask.brs" />
+</component>

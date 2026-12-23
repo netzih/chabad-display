@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chabad Display: a 1920×1080 layout mirroring web/index.html + web/style.css. -->
+<component name="MainScene" extends="Scene">
+  <script type="text/brightscript" uri="MainScene.brs" />
+  <script type="text/brightscript" uri="Util.brs" />
+
+  <children>
+    <Rectangle id="base" width="1920" height="1080" color="0x071226FF" />
+    <Group id="stage">
+      <Poster id="bg" uri="pkg:/images/bg.png" width="1920" height="1080" />
+
+      <!-- ===== left column ===== -->
+      <Poster id="portraitEmpty" uri="pkg:/images/portrait_empty.png" translation="[56,52]" width="540" height="690" />
+      <Poster id="portrait" translation="[56,52]" width="540" height="690" loadDisplayMode="scaleToZoom" loadWidth="540" loadHeight="690" />
+      <Poster id="portraitFrame" uri="pkg:/images/portrait_frame.png" translation="[42,38]" width="568" height="718" />
+
+      <Label id="cap1" translation="[56,772]" width="540" horizAlign="center" color="0xF0D59CFF">
+        <Font role="font" uri="pkg:/fonts/CormorantGaramond-SemiBold.ttf" size="40" />
+      </Label>
+      <Label id="cap2" translation="[56,826]" width="540" horizAlign="center" color="0x9EABC4FF">
+        <Font role="font" uri="pkg:/fonts/Figtree-Regular.ttf" size="20" />
+      </Label>
+      <Rectangle id="orgLine" translation="[56,898]" width="540" height="1" color="0xD8B46E38" />
+      <Label id="orgName" translation="[56,912]" width="540" horizAlign="center" color="0xF4EDE0FF">
+        <Font role="font" uri="pkg:/fonts/CormorantGaramond-SemiBold.ttf" size="34" />
+      </Label>
+      <Label id="orgWeb" translation="[56,958]" width="540" horizAlign="center" color="0xD8B46EFF">
+        <Font role="font" uri="pkg:/fonts/Figtree-Regular.ttf" size="19" />
+      </Label>
+
+      <!-- ===== header ===== -->
+      <Label id="clock" translation="[664,34]" color="0xF4EDE0FF">
+        <Font role="font" uri="pkg:/fonts/Figtree-Light.ttf" size="156" />
+      </Label>
+      <Label id="ampm" translation="[900,124]" color="0xD8B46EFF">
+        <Font role="font" uri="pkg:/fonts/Figtree-Regular.ttf" size="46" />
+      </Label>
+      <Label id="greg" translation="[1064,56]" width="800" horizAlign="right" color="0xF4EDE0FF">
+        <Font role="font" uri="pkg:/fonts/Figtree-Regular.ttf" size="34" />
+      </Label>
+      <Label id="hebEn" translation="[1064,102]" width="800" horizAlign="right" color="0x9EABC4FF">
+        <Font role="font" uri="pkg:/fonts/Figtree-Regular.ttf" size="27" />
+      </Label>
+      <Label id="hebHe" translation="[1064,136]" width="800" horizAlign="right" color="0xF0D59CFF">
+        <Font role="font" uri="pkg:/fonts/FrankRuhlLibre-Bold.ttf" size="46" />
+      </Label>
+
+      <!-- ===== Shabbat card ===== -->
+      <Group id="shabbat" translation="[664,226]">
+        <Poster uri="pkg:/images/card_shabbat.png" width="1200" height="196" />
+        <Group id="shHead" translation="[40,0]">
+          <Label id="shKicker" color="0xD8B46EFF">
+            <Font role="font" uri="pkg:/fonts/Figtree-SemiBold.ttf" size="19" />
+          </Label>
+          <Label id="shTitle" color="0xF4EDE0FF" wrap="true" maxLines="2" lineSpacing="-6">
+            <Font role="font" uri="pkg:/fonts/CormorantGaramond-SemiBold.ttf" size="60" />
+          </Label>
+          <Group id="shSub">
+            <Label id="shHe" color="0xF0D59CFF">
+              <Font role="font" uri="pkg:/fonts/FrankRuhlLibre-Medium.ttf" size="32" />
+            </Label>
+            <Label id="shSubtitle" color="0x9EABC4FF">
+              <Font role="font" uri="pkg:/fonts/Figtree-Regular.ttf" size="24" />
+            </Label>
+            <Group id="shServices" />
+          </Group>
+        </Group>
+        <Group id="shTimes" />
+      </Group>
+
+      <Group id="notices" translation="[664,436]" />
+      <Group id="zmanim" translation="[664,440]" />
+
+      <!-- ===== bottom row: Today's Study card + rotating panel ===== -->
+      <Group id="study" translation="[664,576]">
+        <Poster id="studyBg" uri="pkg:/images/panel.9.png" width="470" height="408" />
+        <Label id="studyTitle" translation="[28,18]" color="0xF0D59CFF" text="Today&#8217;s Study">
+          <Font role="font" uri="pkg:/fonts/CormorantGaramond-SemiBold.ttf" size="34" />
+        </Label>
+        <Group id="studyList" translation="[28,70]" />
+      </Group>
+
+      <Group id="rotator" translation="[1152,576]">
+        <Poster id="rotBg" uri="pkg:/images/panel.9.png" width="712" height="408" />
+        <Label id="rotTitle" translation="[32,20]" color="0xF0D59CFF">
+          <Font role="font" uri="pkg:/fonts/CormorantGaramond-SemiBold.ttf" size="34" />
+        </Label>
+        <Group id="rotDots" />
+        <Group id="rotBody" translation="[32,80]" />
+      </Group>
+
+      <!-- ===== footer ===== -->
+      <Group id="foot" translation="[0,1010]">
+        <Label id="footLeft" color="0x9EABC4FF">
+          <Font role="font" uri="pkg:/fonts/Figtree-Regular.ttf" size="20" />
+        </Label>
+        <Poster id="footStar" uri="pkg:/images/star.png" width="20" height="20" />
+        <Label id="footRight" color="0x9EABC4FF">
+          <Font role="font" uri="pkg:/fonts/Figtree-Regular.ttf" size="20" />
+        </Label>
+        <Rectangle id="status" translation="[1854,15]" width="10" height="10" color="0x00000000" />
+      </Group>
+    </Group>
+
+    <!-- shown only when no display address is set and the setup keyboard was closed -->
+    <Group id="setupHint" visible="false">
+      <Rectangle width="1920" height="1080" color="0x071226FF" />
+      <Label translation="[0,470]" width="1920" horizAlign="center" color="0xF0D59CFF" text="Connect this Roku to a display">
+        <Font role="font" uri="pkg:/fonts/CormorantGaramond-SemiBold.ttf" size="64" />
+      </Label>
+      <Label translation="[0,570]" width="1920" horizAlign="center" color="0x9EABC4FF" text="Press OK to type the address. Press the * button any time to change it.">
+        <Font role="font" uri="pkg:/fonts/Figtree-Regular.ttf" size="30" />
+      </Label>
+    </Group>
+
+    <Animation id="fadeOut" duration="0.6" easeFunction="linear">
+      <FloatFieldInterpolator key="[0.0, 1.0]" keyValue="[1.0, 0.0]" fieldToInterp="rotBody.opacity" />
+    </Animation>
+    <Animation id="fadeIn" duration="0.6" easeFunction="linear">
+      <FloatFieldInterpolator key="[0.0, 1.0]" keyValue="[0.0, 1.0]" fieldToInterp="rotBody.opacity" />
+    </Animation>
+
+    <Timer id="clockTimer" repeat="true" duration="1" />
+    <Timer id="feedTimer" repeat="true" duration="120" />
+    <Timer id="aheadTimer" repeat="true" duration="1800" />
+    <Timer id="slideTimer" repeat="true" duration="15" />
+    <Timer id="nudgeTimer" repeat="true" duration="600" />
+  </children>
+</component>

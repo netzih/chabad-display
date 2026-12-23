@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chabad Display</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/icon-192.png">
+</head>
+<body>
+<div id="stage" class="loading">
+  <aside class="left">
+    <figure class="portrait">
+      <div class="portrait-frame">
+        <img id="portrait-img" alt="">
+        <div class="portrait-empty">
+          <div class="pe-mark">✦</div>
+          <div class="pe-text">Add the portrait at<br><code>web/img/rebbe.jpg</code></div>
+        </div>
+      </div>
+      <figcaption>
+        <div class="cap1" id="cap1"></div>
+        <div class="cap2" id="cap2"></div>
+      </figcaption>
+    </figure>
+    <div class="org">
+      <div class="org-name" id="org-name"></div>
+      <div class="org-web" id="org-web"></div>
+    </div>
+  </aside>
+
+  <main class="right">
+    <header class="top">
+      <div class="clock"><span id="hm">--:--</span><span class="ampm" id="ampm"></span></div>
+      <div class="dates">
+        <div class="greg" id="greg"></div>
+        <div class="heb-en" id="heb-en"></div>
+        <div class="heb-he he" id="heb-he" dir="rtl"></div>
+      </div>
+    </header>
+
+    <section class="card shabbat" id="shabbat">
+      <div class="sh-head">
+        <div class="kicker" id="sh-kicker"></div>
+        <div class="sh-title" id="sh-title"></div>
+        <div class="sh-sub"><span class="he" id="sh-he" dir="rtl"></span><span id="sh-subtitle"></span><span class="sh-services" id="sh-services"></span></div>
+      </div>
+      <div class="sh-times" id="sh-times"></div>
+    </section>
+
+    <div class="notices" id="notices"></div>
+
+    <section class="zmanim" id="zmanim"></section>
+
+    <section class="card spot" id="spot">
+      <div class="spot-flyer" id="spot-flyer"><img id="spot-img" alt=""></div>
+      <div class="spot-info">
+        <div class="kicker" id="spot-kicker"></div>
+        <div class="spot-title" id="spot-title"></div>
+        <div class="spot-when" id="spot-when"></div>
+        <div class="spot-where" id="spot-where"></div>
+        <div class="spot-blurb" id="spot-blurb"></div>
+        <div class="spot-qr" id="spot-qr-wrap"><div class="qr" id="spot-qr"></div><div class="qr-cap">Scan for details<br>&amp; to register</div></div>
+      </div>
+      <div class="spot-progress"><i id="spot-bar"></i></div>
+    </section>
+
+    <div class="bottom" id="bottom">
+      <section class="card study" id="study">
+        <div class="study-title">Today&rsquo;s Study</div>
+        <div class="study-list" id="study-list"></div>
+      </section>
+      <section class="card rotator">
+        <div class="rot-head">
+          <div class="rot-title" id="rot-title"></div>
+          <div class="rot-dots" id="rot-dots"></div>
+        </div>
+        <div class="rot-body" id="rot-body"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span id="foot-left"></span>
+    <span class="foot-dot">✦</span>
+    <span id="foot-right"></span>
+    <span class="status" id="status" title=""></span>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

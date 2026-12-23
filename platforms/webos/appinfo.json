@@ -1,0 +1,14 @@
+{
+  "id": "org.communitydisplay.tv",
+  "version": "1.1.0",
+  "vendor": "Community Display",
+  "type": "web",
+  "main": "index.html",
+  "title": "Community Display",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "splashBackground": "splash.png",
+  "bgColor": "#071226",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}

@@ -1,0 +1,15 @@
+{
+  "name": "chabad-display-server",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@hebcal/core": "^6.16.1",
+    "@hebcal/learning": "^6.13.2",
+    "qrcode": "^1.5.4"
+  },
+  "type": "module",
+  "private": true
+}

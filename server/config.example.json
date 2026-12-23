@@ -1,0 +1,58 @@
+{
+  "org": {
+    "name": "Chabad of Richmond",
+    "tagline": "Chabad Jewish Center of Richmond",
+    "website": "chabadofrichmond.com"
+  },
+  "location": {
+    "name": "Richmond, CA",
+    "latitude": 37.9358,
+    "longitude": -122.3477,
+    "elevation": 0,
+    "tzid": "America/Los_Angeles",
+    "israel": false
+  },
+  "times": {
+    "candleLightingMinutes": 18,
+    "havdalahDegrees": 8.5,
+    "tzeitDegrees": 8.5,
+    "locale": "ashkenazi"
+  },
+  "portrait": {
+    "image": "img/rebbe.jpg",
+    "caption": "The Lubavitcher Rebbe",
+    "subcaption": "Rabbi Menachem Mendel Schneerson"
+  },
+  "events": {
+    "icalUrl": "https://www.chabadofrichmond.com/civicrm/event/ical?reset=1&list=1",
+    "max": 12,
+    "cacheMinutes": 10
+  },
+  "slides": {
+    "seconds": 15,
+    "spotlightSeconds": 20,
+    "order": [
+      "events",
+      "spotlight",
+      "hayomyom",
+      "chabad",
+      "holidays",
+      "announcements"
+    ]
+  },
+  "announcements": [],
+  "quotes": [],
+  "services": [
+    {
+      "title": "Shabbat Services",
+      "weekday": 6,
+      "time": "10:00",
+      "durationMinutes": 150,
+      "location": "2600 Macdonald Ave"
+    }
+  ],
+  "hayomYom": {
+    "file": "data/hayomyom.json",
+    "credit": ""
+  }
+}
