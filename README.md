@@ -36,7 +36,7 @@ Copy `server/config.example.json` to `server/config.json` and edit it. These are
 - `announcements`: a list of `{ "title": "…", "body": "…" }`. Each one becomes its own slide.
 - `quotes`: a list of `{ "text": "…", "source": "…" }`. One is shown per day; add `quotes` to `slides.order` to turn it on.
 - `services`: recurring services, for example `{ "title": "Shabbat Services", "weekday": 6, "time": "10:00", "durationMinutes": 150, "location": "…" }`. `weekday` runs from 0 (Sunday) to 6 (Shabbat). The next occurrence shows on the Shabbat card and in Upcoming Events.
-- `hayomYom.file`: defaults to `data/hayomyom.json`. It holds one entry per Hebrew date, such as `{ "Kislev 15": { "text": "…", "source": "…" } }`; see `data/hayomyom.example.json`. The English text belongs to Kehot and Chabad.org, so only add it once you have their permission. The slide is skipped on days with no entry.
+- `hayomYom.file`: defaults to `data/hayomyom.json`. It holds one entry per Hebrew date, such as `{ "Kislev 15": { "text": "…", "source": "…" } }`; see `data/hayomyom.example.json`. The English text in that file belongs to Kehot and Chabad.org and is included here with permission; get their permission before reusing it elsewhere. The slide is skipped on days with no entry.
 
 The server rereads the config on every request, so no restart is needed.
 

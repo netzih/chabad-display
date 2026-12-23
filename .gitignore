@@ -13,7 +13,6 @@ platforms/android/*.jks
 platforms/android/keystore.properties
 .DS_Store
 
-data/hayomyom.json
 data/settings.json
 data/uploads/
 data/.session-secret
